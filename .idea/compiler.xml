@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="CompilerConfiguration">
+    <annotationProcessing>
+      <profile name="Maven default annotation processors profile" enabled="true">
+        <sourceOutputDir name="target/generated-sources/annotations" />
+        <sourceTestOutputDir name="target/generated-test-sources/test-annotations" />
+        <outputRelativeToContentRoot value="true" />
+        <module name="client-adapter.common" />
+        <module name="client-adapter.launcher" />
+        <module name="client-adapter.escore" />
+        <module name="client-adapter.es8x" />
+      </profile>
+    </annotationProcessing>
+    <bytecodeTargetLevel>
+      <module name="client-adapter.clickhouse" target="1.8" />
+      <module name="client-adapter.es6x" target="1.8" />
+      <module name="client-adapter.es7x" target="1.8" />
+      <module name="client-adapter.hbase" target="1.8" />
+      <module name="client-adapter.kudu" target="1.8" />
+      <module name="client-adapter.logger" target="1.8" />
+      <module name="client-adapter.phoenix" target="1.8" />
+      <module name="client-adapter.rdb" target="1.8" />
+      <module name="client-adapter.tablestore" target="1.8" />
+    </bytecodeTargetLevel>
+  </component>
+</project>

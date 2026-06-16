@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<project name="maven-antrun-" default="main"  >
+<target name="main">
+  <copy todir="/Users/nagocoler/canal/client-adapter/es8x/../launcher/target/classes/es8" overwrite="true">
+    <fileset dir="/Users/nagocoler/canal/client-adapter/es8x/target/classes/es8" erroronmissingdir="true">
+      <include name="*.yml"/>
+    </fileset>
+  </copy>
+</target>
+</project>
